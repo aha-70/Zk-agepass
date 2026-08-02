@@ -1,0 +1,7 @@
+[package]
+name = "zk_agepass"
+type = "bin"
+authors = ["aha-70"]
+compiler_version = ">=0.20.0"
+
+[dependencies]
