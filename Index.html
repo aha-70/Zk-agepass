@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>ZK-AgePass - Démo</title>
+    <style>
+        body { font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; background: #f4f4f9; margin: 0; }
+        .card { background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); text-align: center; max-width: 350px; }
+        button { background: #0070f3; color: white; border: none; padding: 10px 20px; border-radius: 6px; cursor: pointer; font-size: 16px; margin-top: 15px; }
+        .status { margin-top: 15px; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>🛡️ ZK-AgePass</h2>
+        <p>Vérifiez votre majorité sans partager votre date de naissance.</p>
+        <button onclick="verifyAge()">Générer la Preuve ZK</button>
+        <div id="status" class="status"></div>
+    </div>
+
+    <script>
+        function verifyAge() {
+            document.getElementById('status').innerText = "Génération de la preuve en local...";
+            setTimeout(() => {
+                document.getElementById('status').innerText = "✅ Preuve ZK validée ! (Âge ≥ 18)";
+                document.getElementById('status').style.color = "green";
+            }, 1500);
+        }
+    </script>
+</body>
+</html>
